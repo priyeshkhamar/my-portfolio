@@ -26,13 +26,13 @@ export const site = {
   linkedin: "https://linkedin.com/in/priyeshkhamar",
   url: siteUrl,
   description:
-    "Full-stack developer with 2+ years shipping production web apps. Sole developer of a live monitoring, automation and SOAR platform in React, owning the REST API contracts its Laravel backend and iOS app build against.",
+    "Full-stack developer with 2+ years shipping production web and mobile apps. Sole developer of a live monitoring, automation and SOAR platform in React, and of its React Native Android client — owning the REST API contracts the Laravel backend and iOS app also build against.",
 } as const;
 
 export const hero = {
   kicker: "Full-Stack Software Developer",
   headline: "Building production software from idea to deployment.",
-  sub: "Sole developer of a production monitoring & SOAR platform in React — and I own the REST API contracts its Laravel backend and native iOS app build against.",
+  sub: "Sole developer of a production monitoring & SOAR platform — the React web app and its React Native Android client — and I own the REST API contracts its Laravel backend and iOS app also build against.",
 } as const;
 
 export const about = {
@@ -52,7 +52,7 @@ export const about = {
     },
     {
       title: "Communication",
-      body: "I write the API contract down, so backend and iOS build against one reference.",
+      body: "I write the API contract down, so backend, iOS and Android all build against one reference.",
     },
     {
       title: "Technical growth",
@@ -78,13 +78,14 @@ export const experience: ExperienceItem[] = [
     company: "Attra Technologies",
     location: "Ahmedabad",
     summary:
-      "Sole developer of the platform's web app, and the primary technical interface between product and an external engineering team.",
+      "Sole developer of the platform's web app and its React Native Android client, and the primary technical interface between product and an external engineering team.",
     outcomes: [
       "Sole developer of a production React.js web app for a monitoring, automation & SOAR platform — empty repo to live users.",
-      "Designed and documented the REST API contracts for a Laravel backend, consumed identically across web and iOS clients.",
+      "Built the React Native Android client with full feature parity to the web app, sharing the business-logic and API layer across both.",
+      "Designed and documented the REST API contracts for a Laravel backend, consumed identically across web, Android and iOS clients.",
       "Primary technical interface between product and a 3-person external iOS/backend team — scope docs, daily syncs, on-time releases.",
     ],
-    stack: ["React.js", "Redux", "REST contracts", "Laravel (integration)", "iOS (integration)"],
+    stack: ["React.js", "Redux", "React Native (Android)", "REST contracts", "Laravel (integration)", "iOS (integration)"],
   },
   {
     period: "Jul 2023 — Dec 2023",
@@ -153,15 +154,16 @@ export const projects: Project[] = [
     tagline:
       "A monitoring, automation & SOAR platform — one operational view across an organization's tech stack, with automated response on top.",
     description:
-      "Consolidates a dozen security, identity and backup tools — Entra ID, DefensX, Dropsuite and more — into one dashboard, then orchestrates responses. I built and shipped the entire web app independently.",
+      "Consolidates a dozen security, identity and backup tools — Entra ID, DefensX, Dropsuite and more — into one dashboard, then orchestrates responses. I built and shipped both the web app and the React Native Android client independently.",
     highlights: [
-      "Sole React.js developer — empty repo to live users.",
-      "Own the REST API contracts a Laravel backend and iOS app both build against.",
+      "Sole developer of the React.js web app and the React Native Android client — empty repos to live users.",
+      "Full feature parity across web and Android, sharing business-logic and API layers across both clients.",
+      "Own the REST API contracts a Laravel backend, iOS and Android apps all build against.",
       "Normalized a dozen vendor feeds into one canonical schema with explicit error semantics.",
-      "Primary technical interface to a 3-person external engineering team.",
     ],
     stack: [
       "React.js",
+      "React Native",
       "Redux",
       "REST API contracts",
       "Laravel (integration)",
@@ -218,6 +220,7 @@ export const skillGroups: SkillGroup[] = [
     caption: "Where product meets the user.",
     items: [
       "React.js",
+      "React Native (Android)",
       "Redux",
       "Component Architecture",
       "REST API Integration",

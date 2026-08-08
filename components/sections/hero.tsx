@@ -141,13 +141,13 @@ export function Hero() {
           </div>
           <div className="group bg-surface/80 px-6 py-5 backdrop-blur transition-colors hover:bg-surface-2">
             <dt className="text-3xl font-semibold tracking-tight text-accent">Sole</dt>
-            <dd className="mt-1 text-sm text-muted">Developer of the platform web app</dd>
+            <dd className="mt-1 text-sm text-muted">Developer of the web app and Android client</dd>
           </div>
           <div className="group bg-surface/80 px-6 py-5 backdrop-blur transition-colors hover:bg-surface-2">
             <dt className="text-3xl font-semibold tracking-tight">
-              <CountUp value={3} />
+              <CountUp value={4} />
             </dt>
-            <dd className="mt-1 text-sm text-muted">Workstreams · web · iOS · backend</dd>
+            <dd className="mt-1 text-sm text-muted">Workstreams · web · Android · iOS · backend</dd>
           </div>
         </motion.dl>
       </div>

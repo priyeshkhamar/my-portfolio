@@ -41,15 +41,16 @@ export const caseStudies: CaseStudy[] = [
     tagline:
       "A monitoring, automation & SOAR platform — one operational view across an organization's security stack.",
     summary:
-      "CIO 360 pulls a dozen disconnected security tools into one dashboard and orchestrates responses on top. I built the entire web application as its sole developer, and I own the REST API contracts the Laravel backend and native iOS app both build against.",
+      "CIO 360 pulls a dozen disconnected security tools into one dashboard and orchestrates responses on top. I built the entire web application and the React Native Android client as their sole developer, and I own the REST API contracts the Laravel backend and native iOS app both build against.",
     meta: [
-      { label: "Role", value: "Sole web developer · API contract owner" },
+      { label: "Role", value: "Sole web + Android developer · API contract owner" },
       { label: "Timeline", value: "Jan 2024 — Present" },
       { label: "Team", value: "Me + external backend & iOS team (3)" },
       { label: "Users", value: "CIOs, CISOs and MSPs" },
     ],
     stack: [
       "React.js",
+      "React Native",
       "Redux",
       "REST API contracts",
       "Laravel (integration)",
@@ -70,13 +71,14 @@ export const caseStudies: CaseStudy[] = [
         title: "What I built",
         body: [
           "I joined as the only web developer — no frontend codebase, no component library, no API docs, and a backend being built in parallel by an external team. So the job was three things at once: build the entire React web app from an empty repo, design and document the REST API contracts both clients consume, and act as the technical interface between product and the external engineers.",
+          "Once the web app was live, I built the Android client in React Native to full feature parity with the web app — same flows, same contracts, same normalization. Business-logic and the API layer are shared across both clients, so a fix or a new feature lands in one place and reaches both.",
         ],
       },
       {
         id: "architecture",
         title: "How it works",
         body: [
-          "A React SPA and a native iOS app both talk to a Laravel REST API that aggregates the vendor integrations — relational data in MySQL, high-volume vendor payloads in MongoDB. Because two clients with different teams consume the same API, I treated the contract as a designed artifact: written and agreed before either side wrote code.",
+          "A React SPA, a React Native Android app and a native iOS app all talk to a Laravel REST API that aggregates the vendor integrations — relational data in MySQL, high-volume vendor payloads in MongoDB. Because three clients across two teams consume the same API, I treated the contract as a designed artifact: written and agreed before any side wrote code.",
         ],
         bullets: [
           {
@@ -85,11 +87,11 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             title: "Normalize at the contract",
-            body: "A dozen vendor feeds arrive in a dozen shapes. The contract defines one canonical shape per domain, so web and iOS render identical data with zero vendor-specific logic.",
+            body: "A dozen vendor feeds arrive in a dozen shapes. The contract defines one canonical shape per domain, so web, Android and iOS render identical data with zero vendor-specific logic.",
           },
           {
             title: "One response envelope",
-            body: "Every endpoint returns the same envelope with machine-readable error codes, so both clients share one error-handling path instead of special-casing endpoints.",
+            body: "Every endpoint returns the same envelope with machine-readable error codes, so all three clients share one error-handling path instead of special-casing endpoints.",
           },
         ],
         code: {
@@ -129,9 +131,9 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     takeaways: [
-      "Sole developer of a production React platform — empty repo to live users.",
-      "Contract-first API design consumed identically by two client platforms.",
-      "Normalized a dozen vendor feeds into one canonical schema with explicit errors.",
+      "Sole developer of a production React web app and its React Native Android client — empty repos to live users.",
+      "Full feature parity across web and Android, with shared business-logic and API layers.",
+      "Contract-first API design consumed identically by three client platforms.",
       "On multi-client systems, the interface is the product — precision there pays daily.",
     ],
   },
