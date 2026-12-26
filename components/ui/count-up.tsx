@@ -33,7 +33,7 @@ export function CountUp({
 
   return (
     <span ref={ref} className={className}>
-      0{suffix}
+      {value}{suffix}
     </span>
   );
 }

@@ -41,12 +41,12 @@ export const caseStudies: CaseStudy[] = [
     tagline:
       "A monitoring, automation & SOAR platform — one operational view across an organization's security stack.",
     summary:
-      "CIO 360 pulls a dozen disconnected security tools into one dashboard and orchestrates responses on top. I built the entire web application and the React Native Android client as their sole developer, and I own the REST API contracts the Laravel backend and native iOS app both build against.",
+      "CIO 360 pulls 17 disconnected security and IT tools into one dashboard and orchestrates responses on top. I built the web application (~138 screens) and the React Native Android app (~145 screens) as the sole frontend developer, and I defined the 169 REST API contracts the Laravel backend and native iOS app both build against.",
     meta: [
-      { label: "Role", value: "Sole web + Android developer · API contract owner" },
+      { label: "Role", value: "Sole frontend developer (web + Android) · API contract author" },
       { label: "Timeline", value: "Jan 2024 — Present" },
       { label: "Team", value: "Me + external backend & iOS team (3)" },
-      { label: "Users", value: "CIOs, CISOs and MSPs" },
+      { label: "Scale", value: "9 staff users · 14 client orgs · 300+ managed devices" },
     ],
     stack: [
       "React.js",
@@ -63,7 +63,7 @@ export const caseStudies: CaseStudy[] = [
         id: "problem",
         title: "The problem",
         body: [
-          "Mid-size orgs run security across a dozen disconnected tools — Entra ID for identity, DefensX for browsers, Dropsuite for backup — each with its own dashboard and alert format. No one, least of all the CIO who answers for all of it, had a single operational view. CIO 360 gives CIOs and MSPs one place to monitor the whole stack and trigger automated responses from it.",
+          "Mid-size orgs run security across many disconnected tools — Entra ID for identity, DefensX for browsers, Dropsuite for backup — each with its own dashboard and alert format. No one, least of all the CIO who answers for all of it, had a single operational view. CIO 360 gives CIOs and MSPs one place to monitor the whole stack and trigger automated responses from it.",
         ],
       },
       {
@@ -87,7 +87,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             title: "Normalize at the contract",
-            body: "A dozen vendor feeds arrive in a dozen shapes. The contract defines one canonical shape per domain, so web, Android and iOS render identical data with zero vendor-specific logic.",
+            body: "Vendor feeds arrive in as many shapes as there are tools (17 here). The contract defines one canonical shape per domain, so web, Android and iOS render identical data with zero vendor-specific logic.",
           },
           {
             title: "One response envelope",
@@ -131,8 +131,8 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     takeaways: [
-      "Sole developer of a production React web app and its React Native Android client — empty repos to live users.",
-      "Full feature parity across web and Android, with shared business-logic and API layers.",
+      "Sole frontend developer of a production React web app (live) and its React Native Android app (testing complete, release pending).",
+      "Full feature parity across web and Android, built against 169 documented API contracts.",
       "Contract-first API design consumed identically by three client platforms.",
       "On multi-client systems, the interface is the product — precision there pays daily.",
     ],

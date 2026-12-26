@@ -137,17 +137,19 @@ export function Hero() {
             <dt className="text-3xl font-semibold tracking-tight">
               <CountUp value={2} suffix="+" />
             </dt>
-            <dd className="mt-1 text-sm text-muted">Years shipping production</dd>
+            <dd className="mt-1 text-sm text-muted">Years building production software</dd>
           </div>
           <div className="group bg-surface/80 px-6 py-5 backdrop-blur transition-colors hover:bg-surface-2">
-            <dt className="text-3xl font-semibold tracking-tight text-accent">Sole</dt>
-            <dd className="mt-1 text-sm text-muted">Developer of the web app and Android client</dd>
+            <dt className="text-3xl font-semibold tracking-tight text-accent">
+              <CountUp value={14} />
+            </dt>
+            <dd className="mt-1 text-sm text-muted">Client organizations on the platform</dd>
           </div>
           <div className="group bg-surface/80 px-6 py-5 backdrop-blur transition-colors hover:bg-surface-2">
             <dt className="text-3xl font-semibold tracking-tight">
-              <CountUp value={4} />
+              <CountUp value={300} suffix="+" />
             </dt>
-            <dd className="mt-1 text-sm text-muted">Workstreams · web · Android · iOS · backend</dd>
+            <dd className="mt-1 text-sm text-muted">Managed devices monitored</dd>
           </div>
         </motion.dl>
       </div>

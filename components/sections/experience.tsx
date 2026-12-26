@@ -29,8 +29,8 @@ export function Experience() {
           kicker="Trajectory"
           title={
             <>
-              From coordinator{" "}
-              <span className="serif-accent text-accent">to engineer.</span>
+              Where I've{" "}
+              <span className="serif-accent text-accent">built things.</span>
             </>
           }
         />

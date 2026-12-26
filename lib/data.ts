@@ -1,7 +1,6 @@
 /**
  * Single source of truth for all portfolio content.
- * Synced with Priyesh_Khamar_Resume.pdf — copy is written for a senior,
- * product-owning engineer: impact over responsibility.
+ * Synced with Priyesh_Khamar_Resume.pdf (Dec 2026).
  */
 
 /**
@@ -18,7 +17,7 @@ const siteUrl =
 export const site = {
   name: "Priyesh Khamar",
   role: "Full-Stack Software Developer",
-  tagline: "Building production software from idea to deployment.",
+  tagline: "Production web, mobile and AI-integration software.",
   location: "Ahmedabad, India",
   email: "dev.priyeshkhamar@gmail.com",
   phone: "+91 95582 77906",
@@ -26,20 +25,20 @@ export const site = {
   linkedin: "https://linkedin.com/in/priyeshkhamar",
   url: siteUrl,
   description:
-    "Full-stack developer with 2+ years shipping production web and mobile apps. Sole developer of a live monitoring, automation and SOAR platform in React, and of its React Native Android client — owning the REST API contracts the Laravel backend and iOS app also build against.",
+    "Full-stack developer with about 2 years of professional experience building production web and mobile apps. Sole frontend developer of a monitoring and SOAR platform used across 14 client organizations and 300+ managed devices, plus 5 MCP servers that let AI agents operate security and IT systems in plain language.",
 } as const;
 
 export const hero = {
   kicker: "Full-Stack Software Developer",
-  headline: "Building production software from idea to deployment.",
-  sub: "Sole developer of a production monitoring & SOAR platform — the React web app and its React Native Android client — and I own the REST API contracts its Laravel backend and iOS app also build against.",
+  headline: "Production web, mobile and AI-integration software.",
+  sub: "Sole frontend developer of a production monitoring & SOAR platform: the React web app (~138 screens) and its React Native Android app (~145 screens). I also define the REST API contracts its Laravel backend and iOS app build against, and build MCP servers that let AI agents work with security and IT tools.",
 } as const;
 
 export const about = {
   kicker: "About",
   title: "From understanding the product to building it.",
   paragraphs: [
-    "My path into engineering ran through the product side — an ERP internship, then six months coordinating delivery between stakeholders and external engineers. When I moved into development, I built a production React platform from an empty repo and took on the API contracts other teams depend on. Having seen the product side first, I keep the why in view, not just the how.",
+    "I started with an ERP internship in Angular and .NET, then moved to Attra Technologies, where I built a production React platform from an empty repo and took on the API contracts other teams depend on. More recently I've been building MCP servers and AI workflows on top of the same security and IT tools the platform monitors.",
   ],
   pillars: [
     {
@@ -78,27 +77,15 @@ export const experience: ExperienceItem[] = [
     company: "Attra Technologies",
     location: "Ahmedabad",
     summary:
-      "Sole developer of the platform's web app and its React Native Android client, and the primary technical interface between product and an external engineering team.",
+      "Sole frontend developer of CIO 360 (web and Android), author of its REST API contracts, and builder of the MCP servers and AI workflows around it.",
     outcomes: [
-      "Sole developer of a production React.js web app for a monitoring, automation & SOAR platform — empty repo to live users.",
-      "Built the React Native Android client with full feature parity to the web app, sharing the business-logic and API layer across both.",
-      "Designed and documented the REST API contracts for a Laravel backend, consumed identically across web, Android and iOS clients.",
-      "Primary technical interface between product and a 3-person external iOS/backend team — scope docs, daily syncs, on-time releases.",
+      "Built the React.js web app (~138 screens) as the sole frontend developer, from scratch to production. It pulls live data from 17 security and IT tools into one dashboard for 9 staff users across 14 client organizations and 300+ managed devices.",
+      "Built the React Native Android app (~145 screens) with full feature parity. Testing is complete and release is pending.",
+      "Defined 169 REST API endpoint contracts (schemas, request/response formats) for the Laravel backend, consumed by the web, Android and iOS clients, and wrote the technical specs and API docs for the 3-person external iOS/backend team.",
+      "Designed and built 5 MCP servers exposing 37 tools, using AI-assisted development (Claude Code), so AI agents can work with ConnectSecure, NinjaOne, NIST NVD, Cytracom and a read-only database. Reads by default; every write action is gated behind explicit confirmation and rate limits.",
+      "Building ZeroTouchIT (in development), an autonomous MSP platform: onboarding, provisioning and billing modules are built, provisioning a new client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe from one signup flow, with an LLM-based plan recommender and an AI onboarding interview.",
     ],
-    stack: ["React.js", "Redux", "React Native (Android)", "REST contracts", "Laravel (integration)", "iOS (integration)"],
-  },
-  {
-    period: "Jul 2023 — Dec 2023",
-    role: "Project Coordinator",
-    company: "Attra Technologies",
-    location: "Ahmedabad",
-    summary:
-      "Coordinated between stakeholders and external teams — the role where I learned how delivery actually works.",
-    outcomes: [
-      "Coordinated between business stakeholders and external dev teams through daily standups — clear requirements, met deadlines.",
-      "Ran cross-functional syncs and documented decisions — the delivery discipline that led into an engineering role.",
-    ],
-    stack: ["Agile / Scrum", "Delivery", "Stakeholders", "Documentation"],
+    stack: ["React.js", "Redux", "React Native", "TypeScript", "Node.js", "Prisma", "REST contracts", "MCP", "Laravel (integration)", "iOS (integration)"],
   },
   {
     period: "Jan 2023 — Jul 2023",
@@ -154,12 +141,12 @@ export const projects: Project[] = [
     tagline:
       "A monitoring, automation & SOAR platform — one operational view across an organization's tech stack, with automated response on top.",
     description:
-      "Consolidates a dozen security, identity and backup tools — Entra ID, DefensX, Dropsuite and more — into one dashboard, then orchestrates responses. I built and shipped both the web app and the React Native Android client independently.",
+      "Consolidates 17 security and IT tools into one dashboard, flags issues automatically and routes incidents to the right engineer. Used by 9 staff across 14 client organizations and 300+ managed devices. I built the React web app and the React Native Android app as the sole frontend developer.",
     highlights: [
-      "Sole developer of the React.js web app and the React Native Android client — empty repos to live users.",
-      "Full feature parity across web and Android, sharing business-logic and API layers across both clients.",
-      "Own the REST API contracts a Laravel backend, iOS and Android apps all build against.",
-      "Normalized a dozen vendor feeds into one canonical schema with explicit error semantics.",
+      "Sole frontend developer of the React.js web app (~138 screens), live in production.",
+      "React Native Android app (~145 screens) with full feature parity; testing complete, release pending.",
+      "Defined 169 REST API contracts that the Laravel backend, iOS and Android apps build against.",
+      "One canonical schema across 17 vendor tools, with explicit error semantics.",
     ],
     stack: [
       "React.js",
@@ -220,14 +207,16 @@ export const skillGroups: SkillGroup[] = [
     caption: "Where product meets the user.",
     items: [
       "React.js",
-      "React Native (Android)",
+      "React Native",
       "Redux",
-      "Component Architecture",
-      "REST API Integration",
-      "Responsive UI",
+      "React Query",
       "JavaScript (ES6+)",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
       "HTML5",
       "CSS3",
+      "Responsive UI",
     ],
   },
   {
@@ -236,9 +225,21 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "Node.js",
       "Express.js",
+      "Prisma ORM",
       "REST API Design",
       "API Contract Documentation",
-      "Endpoint schemas & data flows",
+      "OAuth 2.0",
+      "JWT",
+      "Stripe integration",
+    ],
+  },
+  {
+    title: "AI & Integrations",
+    caption: "Connecting AI agents to real systems.",
+    items: [
+      "Model Context Protocol (MCP)",
+      "LLM tool integration",
+      "AI agent workflows (Hatz.ai)",
     ],
   },
   {
@@ -254,13 +255,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "Engineering Practices",
     caption: "How the work stays trustworthy.",
-    items: [
-      "Agile / Scrum",
-      "API Contract Design",
-      "Technical Documentation",
-      "Cross-team Coordination",
-      "End-to-end ownership",
-    ],
+    items: ["Agile / Scrum", "API Contract Design", "API Documentation"],
   },
 ];
 
