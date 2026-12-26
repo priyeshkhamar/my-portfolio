@@ -138,6 +138,58 @@ export const caseStudies: CaseStudy[] = [
     ],
   },
   {
+    slug: "zerotouchit",
+    name: "ZeroTouchIT",
+    status: "In development · Attra Technologies",
+    tagline:
+      "An autonomous MSP platform: one signup flow onboards, provisions and bills a new client across the tools an MSP runs on.",
+    summary:
+      "ZeroTouchIT is an autonomous MSP platform with AI-driven workflows, in development at Attra Technologies. The onboarding, provisioning and billing modules are built: a single signup provisions a new client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe, with an LLM-based plan recommender and an AI onboarding interview on top.",
+    meta: [
+      { label: "Role", value: "Developer · Attra Technologies" },
+      { label: "Status", value: "In development" },
+      { label: "Built so far", value: "Onboarding · provisioning · billing" },
+      { label: "Site", value: "zerotouchit.ai" },
+    ],
+    stack: ["React.js", "TypeScript", "Node.js", "Prisma", "Stripe", "LLM integration (Groq)"],
+    links: [{ label: "zerotouchit.ai", href: "https://zerotouchit.ai" }],
+    sections: [
+      {
+        id: "what",
+        title: "What it is",
+        body: [
+          "An MSP normally onboards a new client by hand across several systems: a monitoring and RMM tool, a PSA, network monitoring and billing. ZeroTouchIT is being built to run that whole path from one signup flow, using AI-driven workflows to remove the manual steps.",
+        ],
+      },
+      {
+        id: "built",
+        title: "What's built so far",
+        body: [
+          "The onboarding, provisioning and billing modules are built. The platform is still in development, so more of the autonomous workflows are still to come.",
+        ],
+        bullets: [
+          {
+            title: "One signup, many systems",
+            body: "A single signup flow provisions a new client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe.",
+          },
+          {
+            title: "LLM plan recommender",
+            body: "Enriches the client's website and DNS data, extracts structured details with Groq, and ranks plans with weighted scoring.",
+          },
+          {
+            title: "AI onboarding interview",
+            body: "An interview-style onboarding flow that streams responses to the client with server-sent events (SSE).",
+          },
+        ],
+      },
+    ],
+    takeaways: [
+      "Onboarding, provisioning and billing modules built.",
+      "One signup flow provisions across five systems.",
+      "LLM-driven plan recommendation and onboarding interview.",
+    ],
+  },
+  {
     slug: "portfolio",
     name: "This portfolio",
     status: "Open source · You're looking at it",

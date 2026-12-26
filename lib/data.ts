@@ -162,6 +162,23 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "zerotouchit",
+    name: "ZeroTouchIT",
+    status: "In development · Attra Technologies",
+    tagline:
+      "An autonomous MSP platform: one signup flow onboards, provisions and bills a new client across the tools an MSP runs on.",
+    description:
+      "Onboarding, provisioning and billing modules are built. A single signup provisions a new client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe, with an LLM-based plan recommender and an AI onboarding interview on top.",
+    highlights: [
+      "Onboarding, provisioning and billing modules built.",
+      "One signup flow provisions a client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe.",
+      "LLM plan recommender: website and DNS enrichment, Groq extraction, weighted scoring.",
+      "AI onboarding interview streamed to the client with SSE.",
+    ],
+    stack: ["React.js", "TypeScript", "Node.js", "Prisma", "Stripe", "LLM integration (Groq)"],
+    links: [{ label: "zerotouchit.ai", href: "https://zerotouchit.ai" }],
+  },
+  {
     slug: "portfolio",
     name: "This portfolio",
     status: "Open source · You're looking at it",

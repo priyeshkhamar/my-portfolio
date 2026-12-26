@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
-import { PrintButton } from "@/components/print-button";
+import { ArrowLeft, Download, Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { education, experience, projects, site, skillGroups } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -27,7 +26,14 @@ export default function ResumePage() {
           <ArrowLeft className="h-3.5 w-3.5" />
           Back to site
         </Link>
-        <PrintButton />
+        <a
+          href="/Priyesh_Khamar_Resume.pdf"
+          download
+          className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-bg transition-transform hover:scale-[1.03]"
+        >
+          <Download className="h-4 w-4" />
+          Download PDF
+        </a>
       </div>
 
       {/* paper sheet — light on purpose, matches the printed output */}
