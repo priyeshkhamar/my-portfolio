@@ -94,6 +94,19 @@ export default function ResumePage() {
                     <li key={o}>{o}</li>
                   ))}
                 </ul>
+                {job.links && (
+                  <p className="mt-2 text-[13px] text-neutral-700">
+                    {job.links.map((l) => (
+                      <a
+                        key={l.href}
+                        href={l.href}
+                        className="underline underline-offset-2"
+                      >
+                        {l.label}
+                      </a>
+                    ))}
+                  </p>
+                )}
               </div>
             ))}
           </div>

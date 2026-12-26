@@ -67,6 +67,7 @@ export type ExperienceItem = {
   location: string;
   summary: string;
   outcomes: string[];
+  links?: { label: string; href: string }[];
   stack: string[];
 };
 
@@ -85,6 +86,7 @@ export const experience: ExperienceItem[] = [
       "Designed and built 5 MCP servers exposing 37 tools, using AI-assisted development (Claude Code), so AI agents can work with ConnectSecure, NinjaOne, NIST NVD, Cytracom and a read-only database. Reads by default; every write action is gated behind explicit confirmation and rate limits.",
       "Building ZeroTouchIT (in development), an autonomous MSP platform: onboarding, provisioning and billing modules are built, provisioning a new client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe from one signup flow, with an LLM-based plan recommender and an AI onboarding interview.",
     ],
+    links: [{ label: "ZeroTouchIT (zerotouchit.ai)", href: "https://zerotouchit.ai" }],
     stack: ["React.js", "Redux", "React Native", "TypeScript", "Node.js", "Prisma", "REST contracts", "MCP", "Laravel (integration)", "iOS (integration)"],
   },
   {

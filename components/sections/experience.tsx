@@ -82,6 +82,23 @@ export function Experience() {
                     ))}
                   </ul>
 
+                  {item.links && (
+                    <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+                      {item.links.map((l) => (
+                        <a
+                          key={l.href}
+                          href={l.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 text-accent underline-offset-4 hover:underline"
+                        >
+                          {l.label}
+                          <ArrowUpRight className="h-3.5 w-3.5" />
+                        </a>
+                      ))}
+                    </p>
+                  )}
+
                   <div className="mt-5 flex flex-wrap gap-2">
                     {item.stack.map((s) => (
                       <span
