@@ -66,7 +66,7 @@ export default function OpengraphImage() {
           }}
         >
           <div>React · Node.js · MongoDB · Next.js · TypeScript</div>
-          <div style={{ color: "#c8f751" }}>priyeshkhamar.vercel.app</div>
+          <div style={{ color: "#c8f751" }}>priyeshkhamar-portfolio.pages.dev</div>
         </div>
       </div>
     ),

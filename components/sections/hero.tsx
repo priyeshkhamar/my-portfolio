@@ -85,7 +85,7 @@ export function Hero() {
             transition={{ duration: 0.9, delay: 0.45, ease: EASE }}
             className="serif-accent block text-gradient pb-2 pr-2"
           >
-            from idea to deployment.
+            web, mobile & AI.
           </motion.span>
         </h1>
 

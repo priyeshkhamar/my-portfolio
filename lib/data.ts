@@ -5,13 +5,13 @@
 
 /**
  * Public site URL. Override with NEXT_PUBLIC_SITE_URL if you add a custom
- * domain later; otherwise production resolves to the canonical Vercel domain
+ * domain later; otherwise production resolves to the Cloudflare Pages domain
  * and local development uses localhost.
  */
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
   (process.env.NODE_ENV === "production"
-    ? "https://priyeshkhamar.vercel.app"
+    ? "https://priyeshkhamar-portfolio.pages.dev"
     : "http://localhost:3000");
 
 export const site = {
@@ -19,7 +19,7 @@ export const site = {
   role: "Full-Stack Software Developer",
   tagline: "Production web, mobile and AI-integration software.",
   location: "Ahmedabad, India",
-  email: "dev.priyeshkhamar@gmail.com",
+  email: "priyeshkhamar76@gmail.com",
   phone: "+91 95582 77906",
   github: "https://github.com/priyeshkhamar",
   linkedin: "https://linkedin.com/in/priyeshkhamar",
@@ -30,7 +30,7 @@ export const site = {
 
 export const hero = {
   kicker: "Full-Stack Software Developer",
-  headline: "Production web, mobile and AI-integration software.",
+  headline: "Full-stack developer: web, mobile & AI.",
   sub: "Sole frontend developer of a production monitoring & SOAR platform: the React web app (~138 screens) and its React Native Android app (~145 screens). I also define the REST API contracts its Laravel backend and iOS app build against, and build MCP servers that let AI agents work with security and IT tools.",
 } as const;
 
@@ -80,7 +80,7 @@ export const experience: ExperienceItem[] = [
       "Sole frontend developer of CIO 360 (web and Android), author of its REST API contracts, and builder of the MCP servers and AI workflows around it.",
     outcomes: [
       "Built the React.js web app (~138 screens) as the sole frontend developer, from scratch to production. It pulls live data from 17 security and IT tools into one dashboard for 9 staff users across 14 client organizations and 300+ managed devices.",
-      "Built the React Native Android app (~145 screens) with full feature parity. Testing is complete and release is pending.",
+      "Built the React Native Android app (~145 screens) with full feature parity. Live on the Google Play Store.",
       "Defined 169 REST API endpoint contracts (schemas, request/response formats) for the Laravel backend, consumed by the web, Android and iOS clients, and wrote the technical specs and API docs for the 3-person external iOS/backend team.",
       "Designed and built 5 MCP servers exposing 37 tools, using AI-assisted development (Claude Code), so AI agents can work with ConnectSecure, NinjaOne, NIST NVD, Cytracom and a read-only database. Reads by default; every write action is gated behind explicit confirmation and rate limits.",
       "Building ZeroTouchIT (in development), an autonomous MSP platform: onboarding, provisioning and billing modules are built, provisioning a new client across NinjaOne, Autotask, Auvik, CIO 360 and Stripe from one signup flow, with an LLM-based plan recommender and an AI onboarding interview.",
@@ -144,7 +144,7 @@ export const projects: Project[] = [
       "Consolidates 17 security and IT tools into one dashboard, flags issues automatically and routes incidents to the right engineer. Used by 9 staff across 14 client organizations and 300+ managed devices. I built the React web app and the React Native Android app as the sole frontend developer.",
     highlights: [
       "Sole frontend developer of the React.js web app (~138 screens), live in production.",
-      "React Native Android app (~145 screens) with full feature parity; testing complete, release pending.",
+      "React Native Android app (~145 screens) with full feature parity; live on the Google Play Store.",
       "Defined 169 REST API contracts that the Laravel backend, iOS and Android apps build against.",
       "One canonical schema across 17 vendor tools, with explicit error semantics.",
     ],
@@ -175,7 +175,7 @@ export const projects: Project[] = [
     stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Motion", "Three.js / R3F"],
     links: [
       { label: "GitHub", href: "https://github.com/priyeshkhamar/my-portfolio" },
-      { label: "Live", href: "https://priyeshkhamar.vercel.app" },
+      { label: "Live", href: "https://priyeshkhamar-portfolio.pages.dev" },
     ],
   },
   {

@@ -131,7 +131,7 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
     takeaways: [
-      "Sole frontend developer of a production React web app (live) and its React Native Android app (testing complete, release pending).",
+      "Sole frontend developer of a production React web app (live) and its React Native Android app (live on the Google Play Store).",
       "Full feature parity across web and Android, built against 169 documented API contracts.",
       "Contract-first API design consumed identically by three client platforms.",
       "On multi-client systems, the interface is the product — precision there pays daily.",
@@ -149,7 +149,7 @@ export const caseStudies: CaseStudy[] = [
       { label: "Role", value: "Design + engineering, solo" },
       { label: "Type", value: "Open source" },
       { label: "Stack", value: "Next.js 15 · React 19 · Tailwind 4" },
-      { label: "Hosting", value: "Vercel · fully static" },
+      { label: "Hosting", value: "Cloudflare Pages · fully static" },
     ],
     stack: [
       "Next.js 15",
@@ -161,7 +161,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     links: [
       { label: "GitHub", href: "https://github.com/priyeshkhamar/my-portfolio" },
-      { label: "Live", href: "https://priyeshkhamar.vercel.app" },
+      { label: "Live", href: "https://priyeshkhamar-portfolio.pages.dev" },
     ],
     sections: [
       {
